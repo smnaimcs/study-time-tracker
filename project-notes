@@ -1,0 +1,14 @@
+study-time-tracker/
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/
+│       │       └── studytimetracker/
+│       │           ├── Main.java
+│       │           ├── TimerFrame.java
+│       │           ├── HistoryPanel.java
+│       │           ├── TimerSession.java
+│       │           └── DataStorage.java
+│       └── resources/
+├── target/
+└── pom.xml
